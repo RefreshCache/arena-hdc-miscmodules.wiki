@@ -14,7 +14,7 @@ The following charts use the following [[GoogleChartsXSLT]] file (unless otherwi
 
 ## Attendance[&para;](#Attendance)
 
-*   Weekend attendance per campus. [[Cust_hdc_sp_weekendAttendanceStats]] [[/Cust_hdc_sp_weekendAttendanceStats_XSLT]]
+*   Weekend attendance per campus. [[Cust_hdc_sp_weekendAttendanceStats]] [[Cust_hdc_sp_weekendAttendanceStats_XSLT]]
 
 ![](https://raw.githubusercontent.com/RefreshCache/arena-hdc-miscmodules/downloads/misc/WeekendAttendancePerCampus.png)
 
