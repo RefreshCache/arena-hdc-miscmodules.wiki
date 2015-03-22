@@ -1,6 +1,6 @@
 # Charts[&para;](#Charts)
 
-The following charts use the following [XSLT](/projects/hdcmiscmodules/wiki/GoogleChartsXSLT) file (unless otherwise specified) to draw the chart.  The SqlViaXSLT module provides the required settings for what type of chart is displayed.
+The following charts use the following [[GoogleChartsXSLT]] file (unless otherwise specified) to draw the chart.  The SqlViaXSLT module provides the required settings for what type of chart is displayed.
 
 ## Check-in[&para;](#Check-in)
 
