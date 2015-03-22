@@ -1,5 +1,3 @@
-## Cust hdc sp weekendAttendanceStats
-
 * This SQL uses a few custom functions to retrieve the actual head counts. A sample one is provided here to get an idea of what to do: [[cust_hdc_fn_victorville_headcount]]
 
 ```sql
